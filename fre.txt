@@ -1,0 +1,459 @@
+yu-gi-oh/
+│
+├── index.html                       # Página principal
+├── home.html                        # Página Home (enlaces a temporadas)
+│
+├── Temporada 0 El Juego de Las Sombras/
+│   ├── index.html
+│   └── episodio/
+│       ├── espisodio - copia (1).html
+│       ├── espisodio - copia (2).html
+│       ├── espisodio - copia (3).html
+│       ├── espisodio - copia (4).html
+│       ├── espisodio - copia (5).html
+│       ├── espisodio - copia (6).html
+│       ├── espisodio - copia (7).html
+│       ├── espisodio - copia (8).html
+│       ├── espisodio - copia (9).html
+│       ├── espisodio - copia (10).html
+│       ├── espisodio - copia (11).html
+│       ├── espisodio - copia (12).html
+│       ├── espisodio - copia (13).html
+│       ├── espisodio - copia (14).html
+│       ├── espisodio - copia (15).html
+│       ├── espisodio - copia (16).html
+│       ├── espisodio - copia (17).html
+│       ├── espisodio - copia (18).html
+│       ├── espisodio - copia (19).html
+│       ├── espisodio - copia (20).html
+│       ├── espisodio - copia (21).html
+│       ├── espisodio - copia (22).html
+│       ├── espisodio - copia (23).html
+│       ├── espisodio - copia (24).html
+│       ├── espisodio - copia (25).html
+│       ├── espisodio - copia (26).html
+│       ├── espisodio - copia (27).html
+│       ├── espisodio - copia (28).html
+│       ├── espisodio - copia (29).html
+│       ├── espisodio - copia (30).html
+│       ├── espisodio - copia (31).html
+│       ├── espisodio - copia (32).html
+│       ├── espisodio - copia (33).html
+│       ├── espisodio - copia (34).html
+│       ├── espisodio - copia (35).html
+│       ├── espisodio - copia (36).html
+│       ├── espisodio - copia (37).html
+│       ├── espisodio - copia (38).html
+│       ├── espisodio - copia (39).html
+│       ├── espisodio - copia (40).html
+│       ├── espisodio - copia (41).html
+│       ├── espisodio - copia (42).html
+│       ├── espisodio - copia (43).html
+│       ├── espisodio - copia (44).html
+│       ├── espisodio - copia (45).html
+│       ├── espisodio - copia (46).html
+│       ├── espisodio - copia (47).html
+│       ├── espisodio - copia (48).html
+│       ├── espisodio - copia (49).html
+│       └── espisodio - copia (50).html
+│
+├── Temporada 1 El Reino de los Duelistas/
+│   ├── index.html
+│   └── episodio/
+│       ├── espisodio - copia (1).html
+│       ├── espisodio - copia (2).html
+│       ├── espisodio - copia (3).html
+│       ├── espisodio - copia (4).html
+│       ├── espisodio - copia (5).html
+│       ├── espisodio - copia (6).html
+│       ├── espisodio - copia (7).html
+│       ├── espisodio - copia (8).html
+│       ├── espisodio - copia (9).html
+│       ├── espisodio - copia (10).html
+│       ├── espisodio - copia (11).html
+│       ├── espisodio - copia (12).html
+│       ├── espisodio - copia (13).html
+│       ├── espisodio - copia (14).html
+│       ├── espisodio - copia (15).html
+│       ├── espisodio - copia (16).html
+│       ├── espisodio - copia (17).html
+│       ├── espisodio - copia (18).html
+│       ├── espisodio - copia (19).html
+│       ├── espisodio - copia (20).html
+│       ├── espisodio - copia (21).html
+│       ├── espisodio - copia (22).html
+│       ├── espisodio - copia (23).html
+│       ├── espisodio - copia (24).html
+│       ├── espisodio - copia (25).html
+│       ├── espisodio - copia (26).html
+│       ├── espisodio - copia (27).html
+│       ├── espisodio - copia (28).html
+│       ├── espisodio - copia (29).html
+│       ├── espisodio - copia (30).html
+│       ├── espisodio - copia (31).html
+│       ├── espisodio - copia (32).html
+│       ├── espisodio - copia (33).html
+│       ├── espisodio - copia (34).html
+│       ├── espisodio - copia (35).html
+│       ├── espisodio - copia (36).html
+│       ├── espisodio - copia (37).html
+│       ├── espisodio - copia (38).html
+│       ├── espisodio - copia (39).html
+│       ├── espisodio - copia (40).html
+│       ├── espisodio - copia (41).html
+│       ├── espisodio - copia (42).html
+│       ├── espisodio - copia (43).html
+│       ├── espisodio - copia (44).html
+│       ├── espisodio - copia (45).html
+│       ├── espisodio - copia (46).html
+│       ├── espisodio - copia (47).html
+│       ├── espisodio - copia (48).html
+│       ├── espisodio - copia (49).html
+│       └── espisodio - copia (50).html
+│
+├── Temporada 2 Ciudad Batalla/
+│   ├── index.html
+│   └── episodio/
+│       ├── espisodio - copia (1).html
+│       ├── espisodio - copia (2).html
+│       ├── espisodio - copia (3).html
+│       ├── espisodio - copia (4).html
+│       ├── espisodio - copia (5).html
+│       ├── espisodio - copia (6).html
+│       ├── espisodio - copia (7).html
+│       ├── espisodio - copia (8).html
+│       ├── espisodio - copia (9).html
+│       ├── espisodio - copia (10).html
+│       ├── espisodio - copia (11).html
+│       ├── espisodio - copia (12).html
+│       ├── espisodio - copia (13).html
+│       ├── espisodio - copia (14).html
+│       ├── espisodio - copia (15).html
+│       ├── espisodio - copia (16).html
+│       ├── espisodio - copia (17).html
+│       ├── espisodio - copia (18).html
+│       ├── espisodio - copia (19).html
+│       ├── espisodio - copia (20).html
+│       ├── espisodio - copia (21).html
+│       ├── espisodio - copia (22).html
+│       ├── espisodio - copia (23).html
+│       ├── espisodio - copia (24).html
+│       ├── espisodio - copia (25).html
+│       ├── espisodio - copia (26).html
+│       ├── espisodio - copia (27).html
+│       ├── espisodio - copia (28).html
+│       ├── espisodio - copia (29).html
+│       ├── espisodio - copia (30).html
+│       ├── espisodio - copia (31).html
+│       ├── espisodio - copia (32).html
+│       ├── espisodio - copia (33).html
+│       ├── espisodio - copia (34).html
+│       ├── espisodio - copia (35).html
+│       ├── espisodio - copia (36).html
+│       ├── espisodio - copia (37).html
+│       ├── espisodio - copia (38).html
+│       ├── espisodio - copia (39).html
+│       ├── espisodio - copia (40).html
+│       ├── espisodio - copia (41).html
+│       ├── espisodio - copia (42).html
+│       ├── espisodio - copia (43).html
+│       ├── espisodio - copia (44).html
+│       ├── espisodio - copia (45).html
+│       ├── espisodio - copia (46).html
+│       ├── espisodio - copia (47).html
+│       ├── espisodio - copia (48).html
+│       ├── espisodio - copia (49).html
+│       └── espisodio - copia (50).html
+│
+├── Temporada 3 El Mundo Virtual de Noah/
+│   ├── index.html
+│   └── episodio/
+│       ├── espisodio - copia (1).html
+│       ├── espisodio - copia (2).html
+│       ├── espisodio - copia (3).html
+│       ├── espisodio - copia (4).html
+│       ├── espisodio - copia (5).html
+│       ├── espisodio - copia (6).html
+│       ├── espisodio - copia (7).html
+│       ├── espisodio - copia (8).html
+│       ├── espisodio - copia (9).html
+│       ├── espisodio - copia (10).html
+│       ├── espisodio - copia (11).html
+│       ├── espisodio - copia (12).html
+│       ├── espisodio - copia (13).html
+│       ├── espisodio - copia (14).html
+│       ├── espisodio - copia (15).html
+│       ├── espisodio - copia (16).html
+│       ├── espisodio - copia (17).html
+│       ├── espisodio - copia (18).html
+│       ├── espisodio - copia (19).html
+│       ├── espisodio - copia (20).html
+│       ├── espisodio - copia (21).html
+│       ├── espisodio - copia (22).html
+│       ├── espisodio - copia (23).html
+│       ├── espisodio - copia (24).html
+│       ├── espisodio - copia (25).html
+│       ├── espisodio - copia (26).html
+│       ├── espisodio - copia (27).html
+│       ├── espisodio - copia (28).html
+│       ├── espisodio - copia (29).html
+│       ├── espisodio - copia (30).html
+│       ├── espisodio - copia (31).html
+│       ├── espisodio - copia (32).html
+│       ├── espisodio - copia (33).html
+│       ├── espisodio - copia (34).html
+│       ├── espisodio - copia (35).html
+│       ├── espisodio - copia (36).html
+│       ├── espisodio - copia (37).html
+│       ├── espisodio - copia (38).html
+│       ├── espisodio - copia (39).html
+│       ├── espisodio - copia (40).html
+│       ├── espisodio - copia (41).html
+│       ├── espisodio - copia (42).html
+│       ├── espisodio - copia (43).html
+│       ├── espisodio - copia (44).html
+│       ├── espisodio - copia (45).html
+│       ├── espisodio - copia (46).html
+│       ├── espisodio - copia (47).html
+│       ├── espisodio - copia (48).html
+│       ├── espisodio - copia (49).html
+│       └── espisodio - copia (50).html
+│
+├── Temporada 3.5 Final de Ciudad Batallas/
+│   ├── index.html
+│   └── episodio/
+│       ├── espisodio - copia (1).html
+│       ├── espisodio - copia (2).html
+│       ├── espisodio - copia (3).html
+│       ├── espisodio - copia (4).html
+│       ├── espisodio - copia (5).html
+│       ├── espisodio - copia (6).html
+│       ├── espisodio - copia (7).html
+│       ├── espisodio - copia (8).html
+│       ├── espisodio - copia (9).html
+│       ├── espisodio - copia (10).html
+│       ├── espisodio - copia (11).html
+│       ├── espisodio - copia (12).html
+│       ├── espisodio - copia (13).html
+│       ├── espisodio - copia (14).html
+│       ├── espisodio - copia (15).html
+│       ├── espisodio - copia (16).html
+│       ├── espisodio - copia (17).html
+│       ├── espisodio - copia (18).html
+│       ├── espisodio - copia (19).html
+│       ├── espisodio - copia (20).html
+│       ├── espisodio - copia (21).html
+│       ├── espisodio - copia (22).html
+│       ├── espisodio - copia (23).html
+│       ├── espisodio - copia (24).html
+│       ├── espisodio - copia (25).html
+│       ├── espisodio - copia (26).html
+│       ├── espisodio - copia (27).html
+│       ├── espisodio - copia (28).html
+│       ├── espisodio - copia (29).html
+│       ├── espisodio - copia (30).html
+│       ├── espisodio - copia (31).html
+│       ├── espisodio - copia (32).html
+│       ├── espisodio - copia (33).html
+│       ├── espisodio - copia (34).html
+│       ├── espisodio - copia (35).html
+│       ├── espisodio - copia (36).html
+│       ├── espisodio - copia (37).html
+│       ├── espisodio - copia (38).html
+│       ├── espisodio - copia (39).html
+│       ├── espisodio - copia (40).html
+│       ├── espisodio - copia (41).html
+│       ├── espisodio - copia (42).html
+│       ├── espisodio - copia (43).html
+│       ├── espisodio - copia (44).html
+│       ├── espisodio - copia (45).html
+│       ├── espisodio - copia (46).html
+│       ├── espisodio - copia (47).html
+│       ├── espisodio - copia (48).html
+│       ├── espisodio - copia (49).html
+│       └── espisodio - copia (50).html
+│
+├── Temporada 4 El Despertar de Los Dragones/
+│   ├── index.html
+│   └── episodio/
+│       ├── espisodio - copia (1).html
+│       ├── espisodio - copia (2).html
+│       ├── espisodio - copia (3).html
+│       ├── espisodio - copia (4).html
+│       ├── espisodio - copia (5).html
+│       ├── espisodio - copia (6).html
+│       ├── espisodio - copia (7).html
+│       ├── espisodio - copia (8).html
+│       ├── espisodio - copia (9).html
+│       ├── espisodio - copia (10).html
+│       ├── espisodio - copia (11).html
+│       ├── espisodio - copia (12).html
+│       ├── espisodio - copia (13).html
+│       ├── espisodio - copia (14).html
+│       ├── espisodio - copia (15).html
+│       ├── espisodio - copia (16).html
+│       ├── espisodio - copia (17).html
+│       ├── espisodio - copia (18).html
+│       ├── espisodio - copia (19).html
+│       ├── espisodio - copia (20).html
+│       ├── espisodio - copia (21).html
+│       ├── espisodio - copia (22).html
+│       ├── espisodio - copia (23).html
+│       ├── espisodio - copia (24).html
+│       ├── espisodio - copia (25).html
+│       ├── espisodio - copia (26).html
+│       ├── espisodio - copia (27).html
+│       ├── espisodio - copia (28).html
+│       ├── espisodio - copia (29).html
+│       ├── espisodio - copia (30).html
+│       ├── espisodio - copia (31).html
+│       ├── espisodio - copia (32).html
+│       ├── espisodio - copia (33).html
+│       ├── espisodio - copia (34).html
+│       ├── espisodio - copia (35).html
+│       ├── espisodio - copia (36).html
+│       ├── espisodio - copia (37).html
+│       ├── espisodio - copia (38).html
+│       ├── espisodio - copia (39).html
+│       ├── espisodio - copia (40).html
+│       ├── espisodio - copia (41).html
+│       ├── espisodio - copia (42).html
+│       ├── espisodio - copia (43).html
+│       ├── espisodio - copia (44).html
+│       ├── espisodio - copia (45).html
+│       ├── espisodio - copia (46).html
+│       ├── espisodio - copia (47).html
+│       ├── espisodio - copia (48).html
+│       ├── espisodio - copia (49).html
+│       └── espisodio - copia (50).html
+│
+├── Temporada 5.5 Las Memorias del Faraon/
+│   ├── index.html
+│   └── episodio/
+│       ├── espisodio - copia (1).html
+│       ├── espisodio - copia (2).html
+│       ├── espisodio - copia (3).html
+│       ├── espisodio - copia (4).html
+│       ├── espisodio - copia (5).html
+│       ├── espisodio - copia (6).html
+│       ├── espisodio - copia (7).html
+│       ├── espisodio - copia (8).html
+│       ├── espisodio - copia (9).html
+│       ├── espisodio - copia (10).html
+│       ├── espisodio - copia (11).html
+│       ├── espisodio - copia (12).html
+│       ├── espisodio - copia (13).html
+│       ├── espisodio - copia (14).html
+│       ├── espisodio - copia (15).html
+│       ├── espisodio - copia (16).html
+│       ├── espisodio - copia (17).html
+│       ├── espisodio - copia (18).html
+│       ├── espisodio - copia (19).html
+│       ├── espisodio - copia (20).html
+│       ├── espisodio - copia (21).html
+│       ├── espisodio - copia (22).html
+│       ├── espisodio - copia (23).html
+│       ├── espisodio - copia (24).html
+│       ├── espisodio - copia (25).html
+│       ├── espisodio - copia (26).html
+│       ├── espisodio - copia (27).html
+│       ├── espisodio - copia (28).html
+│       ├── espisodio - copia (29).html
+│       ├── espisodio - copia (30).html
+│       ├── espisodio - copia (31).html
+│       ├── espisodio - copia (32).html
+│       ├── espisodio - copia (33).html
+│       ├── espisodio - copia (34).html
+│       ├── espisodio - copia (35).html
+│       ├── espisodio - copia (36).html
+│       ├── espisodio - copia (37).html
+│       ├── espisodio - copia (38).html
+│       ├── espisodio - copia (39).html
+│       ├── espisodio - copia (40).html
+│       ├── espisodio - copia (41).html
+│       ├── espisodio - copia (42).html
+│       ├── espisodio - copia (43).html
+│       ├── espisodio - copia (44).html
+│       ├── espisodio - copia (45).html
+│       ├── espisodio - copia (46).html
+│       ├── espisodio - copia (47).html
+│       ├── espisodio - copia (48).html
+│       ├── espisodio - copia (49).html
+│       └── espisodio - copia (50).html
+│
+└── Especial Monstruos Encapsulados/
+│   ├── index.html
+│   └── episodio/
+│       ├── espisodio - copia (1).html
+│       ├── espisodio - copia (2).html
+│       ├── espisodio - copia (3).html
+│       ├── espisodio - copia (4).html
+│       ├── espisodio - copia (5).html
+│       ├── espisodio - copia (6).html
+│       ├── espisodio - copia (7).html
+│       ├── espisodio - copia (8).html
+│       ├── espisodio - copia (9).html
+│       ├── espisodio - copia (10).html
+│       ├── espisodio - copia (11).html
+│       ├── espisodio - copia (12).html
+│       ├── espisodio - copia (13).html
+│       ├── espisodio - copia (14).html
+│       ├── espisodio - copia (15).html
+│       ├── espisodio - copia (16).html
+│       ├── espisodio - copia (17).html
+│       ├── espisodio - copia (18).html
+│       ├── espisodio - copia (19).html
+│       ├── espisodio - copia (20).html
+│       ├── espisodio - copia (21).html
+│       ├── espisodio - copia (22).html
+│       ├── espisodio - copia (23).html
+│       ├── espisodio - copia (24).html
+│       ├── espisodio - copia (25).html
+│       ├── espisodio - copia (26).html
+│       ├── espisodio - copia (27).html
+│       ├── espisodio - copia (28).html
+│       ├── espisodio - copia (29).html
+│       ├── espisodio - copia (30).html
+│       ├── espisodio - copia (31).html
+│       ├── espisodio - copia (32).html
+│       ├── espisodio - copia (33).html
+│       ├── espisodio - copia (34).html
+│       ├── espisodio - copia (35).html
+│       ├── espisodio - copia (36).html
+│       ├── espisodio - copia (37).html
+│       ├── espisodio - copia (38).html
+│       ├── espisodio - copia (39).html
+│       ├── espisodio - copia (40).html
+│       ├── espisodio - copia (41).html
+│       ├── espisodio - copia (42).html
+│       ├── espisodio - copia (43).html
+│       ├── espisodio - copia (44).html
+│       ├── espisodio - copia (45).html
+│       ├── espisodio - copia (46).html
+│       ├── espisodio - copia (47).html
+│       ├── espisodio - copia (48).html
+│       ├── espisodio - copia (49).html
+│       └── espisodio - copia (50).html
+
+
+
+
+
+
+
+…or create a new repository on the command line
+echo "# yu-gi-oh" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/welding30001994/yu-gi-oh.git
+git push -u origin main
+
+
+
+
+
+
+
+

@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yu-Gi-Oh! Duel Nexus | Archivo de Temporadas</title>
+    <style>
+        /* TODOS TUS ESTILOS ACTUALES SE MANTIENEN IGUAL */
+        :root {
+            --primary: #0a0a2a;
+            --secondary: #1a1a4a;
+            --accent: #00a8ff;
+            --accent-glow: rgba(0, 168, 255, 0.5);
+            --text: #e0e0ff;
+            --text-dim: #a0a0c0;
+            --gold: #ffcc00;
+            --gold-glow: rgba(255, 204, 0, 0.5);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, var(--primary), #000022);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .background-effects {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+        
+        .grid-lines {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(0, 168, 255, 0.1) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 168, 255, 0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            transform: perspective(500px) rotateX(60deg);
+            transform-origin: bottom;
+        }
+        
+        .floating-particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .particle {
+            position: absolute;
+            background: var(--accent);
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: float 15s infinite linear;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0) translateX(0); }
+            50% { transform: translateY(-100px) translateX(100px); }
+            100% { transform: translateY(0) translateX(0); }
+        }
+        
+        header {
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(0, 168, 255, 0.2);
+            background: rgba(10, 10, 42, 0.8);
+            backdrop-filter: blur(10px);
+        }
+        
+        .logo {
+            font-size: 2rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            background: linear-gradient(to right, var(--gold), #ff9900);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+        }
+        
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .user-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(to right, var(--accent), #0077cc);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+        }
+        
+        .logout-btn {
+            background: rgba(255, 50, 50, 0.2);
+            border: 1px solid rgba(255, 50, 50, 0.5);
+            color: #ff6666;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .logout-btn:hover {
+            background: rgba(255, 50, 50, 0.4);
+            box-shadow: 0 0 10px rgba(255, 50, 50, 0.3);
+        }
+        
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .page-title {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .page-title h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(to right, var(--accent), var(--gold));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .page-title p {
+            color: var(--text-dim);
+            font-size: 1.1rem;
+        }
+        
+        .seasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .season-card {
+            background: rgba(20, 20, 60, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 168, 255, 0.3);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .season-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent);
+            box-shadow: 0 10px 25px rgba(0, 168, 255, 0.3);
+        }
+        
+        .season-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, var(--gold), var(--accent));
+        }
+        
+        .season-image {
+            height: 180px;
+            background: linear-gradient(135deg, #1a1a4a, #0a0a2a);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .season-image::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.7));
+        }
+        
+        .season-icon {
+            font-size: 4rem;
+            color: var(--gold);
+            text-shadow: 0 0 15px var(--gold-glow);
+            z-index: 1;
+        }
+        
+        .season-info {
+            padding: 1.5rem;
+        }
+        
+        .season-number {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            margin-bottom: 0.5rem;
+        }
+        
+        .season-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            color: var(--text);
+        }
+        
+        .season-description {
+            font-size: 0.9rem;
+            color: var(--text-dim);
+            line-height: 1.5;
+            margin-bottom: 1.2rem;
+        }
+        
+        .season-stats {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: var(--text-dim);
+        }
+        
+        .season-episodes {
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+        
+        .access-btn {
+            display: block;
+            width: 100%;
+            padding: 0.8rem;
+            background: linear-gradient(to right, var(--accent), #0077cc);
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 1rem;
+            text-decoration: none;
+            text-align: center;
+        }
+        
+        .access-btn:hover {
+            background: linear-gradient(to right, #0077cc, #005599);
+            box-shadow: 0 0 15px rgba(0, 168, 255, 0.5);
+            text-decoration: none;
+            color: white;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-dim);
+            font-size: 0.8rem;
+            border-top: 1px solid rgba(0, 168, 255, 0.2);
+            margin-top: 3rem;
+        }
+        
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary), #000022);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        
+        .loading-screen.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .loading-logo {
+            font-size: 4rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            margin-bottom: 2rem;
+            background: linear-gradient(to right, var(--gold), #ff9900, var(--accent));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 15px rgba(255, 204, 0, 0.7);
+        }
+        
+        .loading-text {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            color: var(--text);
+            text-align: center;
+        }
+        
+        .loading-animation {
+            width: 80px;
+            height: 80px;
+            position: relative;
+        }
+        
+        .loading-circle {
+            width: 100%;
+            height: 100%;
+            border: 5px solid rgba(0, 168, 255, 0.3);
+            border-top: 5px solid var(--accent);
+            border-radius: 50%;
+            animation: spin 1.5s linear infinite;
+        }
+        
+        .loading-circle-inner {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(255, 204, 0, 0.3);
+            border-bottom: 3px solid var(--gold);
+            border-radius: 50%;
+            animation: spin-reverse 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        @keyframes spin-reverse {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(-360deg); }
+        }
+        
+        .progress-bar {
+            width: 300px;
+            height: 8px;
+            background: rgba(20, 20, 60, 0.7);
+            border-radius: 4px;
+            margin-top: 2rem;
+            overflow: hidden;
+        }
+        
+        .progress {
+            height: 100%;
+            background: linear-gradient(to right, var(--gold), var(--accent));
+            width: 0%;
+            border-radius: 4px;
+            transition: width 0.3s ease;
+        }
+        
+        .loading-message {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: var(--text-dim);
+            text-align: center;
+            min-height: 1.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .main-container {
+                padding: 1rem;
+            }
+            
+            .seasons-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            header {
+                padding: 1rem;
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .page-title h1 {
+                font-size: 2rem;
+            }
+            
+            .loading-logo {
+                font-size: 2.5rem;
+            }
+            
+            .progress-bar {
+                width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background-effects">
+        <div class="grid-lines"></div>
+        <div class="floating-particles" id="particles"></div>
+    </div>
+    
+    <header>
+        <div class="logo">Yu-Gi-Oh! Nexus</div>
+        <div class="user-info">
+            <div class="user-avatar" id="userAvatar">YU</div>
+            <div class="user-name" id="userName">Duelista Yugi</div>
+            <button class="logout-btn" onclick="logout()">Cerrar Sesión</button>
+        </div>
+    </header>
+    
+    <div class="main-container">
+        <div class="page-title">
+            <h1>Archivo de Temporadas</h1>
+            <p>Selecciona una temporada para acceder a sus episodios</p>
+        </div>
+        
+        <div class="seasons-grid">
+            <!-- Temporada 0 -->
+            <div class="season-card">
+                <div class="season-image">
+                    <div class="season-icon">⚔️</div>
+                </div>
+                <div class="season-info">
+                    <div class="season-number">TEMPORADA 0</div>
+                    <div class="season-title">El Juego de Las Sombras</div>
+                    <div class="season-description">
+                        La temporada original que introdujo el peligroso Juego de las Sombras y estableció los fundamentos de la serie.
+                    </div>
+                    <div class="season-stats">
+                        <div class="season-episodes">
+                            <span>📺</span>
+                            <span>27 episodios</span>
+                        </div>
+                        <div class="season-year">1998</div>
+                    </div>
+                    <a href="./Temporada 0 El Juego de Las Sombras/index.html" class="access-btn" onclick="showLoading(event, 'El Juego de Las Sombras')">
+                        Acceder a Temporada
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Temporada 1 -->
+            <div class="season-card">
+                <div class="season-image">
+                    <div class="season-icon">👑</div>
+                </div>
+                <div class="season-info">
+                    <div class="season-number">TEMPORADA 1</div>
+                    <div class="season-title">El Reino de los Duelistas</div>
+                    <div class="season-description">
+                        Yugi y sus amigos compiten en el Torneo de Duelo de Monstruos de KaibaCorp para salvar al abuelo de Yugi.
+                    </div>
+                    <div class="season-stats">
+                        <div class="season-episodes">
+                            <span>📺</span>
+                            <span>49 episodios</span>
+                        </div>
+                        <div class="season-year">2000-2001</div>
+                    </div>
+                    <a href="./Temporada 1 El Reino de los Duelistas/index.html" class="access-btn" onclick="showLoading(event, 'El Reino de los Duelistas')">
+                        Acceder a Temporada
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Temporada 2 -->
+            <div class="season-card">
+                <div class="season-image">
+                    <div class="season-icon">🏙️</div>
+                </div>
+                <div class="season-info">
+                    <div class="season-number">TEMPORADA 2</div>
+                    <div class="season-title">Ciudad Batalla</div>
+                    <div class="season-description">
+                        Los duelistas compiten en el torneo Battle City para reunir las tres cartas de Dios Egipcio y detener a Marik.
+                    </div>
+                    <div class="season-stats">
+                        <div class="season-episodes">
+                            <span>📺</span>
+                            <span>43 episodios</span>
+                        </div>
+                        <div class="season-year">2001</div>
+                    </div>
+                    <a href="./Temporada 2 Ciudad Batalla/index.html" class="access-btn" onclick="showLoading(event, 'Ciudad Batalla')">
+                        Acceder a Temporada
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Temporada 3 -->
+            <div class="season-card">
+                <div class="season-image">
+                    <div class="season-icon">💻</div>
+                </div>
+                <div class="season-info">
+                    <div class="season-number">TEMPORADA 3</div>
+                    <div class="season-title">El Mundo Virtual de Noah</div>
+                    <div class="season-description">
+                        Los duelistas son atrapados en un mundo virtual creado por Noah Kaiba para enfrentar desafíos digitales.
+                    </div>
+                    <div class="season-stats">
+                        <div class="season-episodes">
+                            <span>📺</span>
+                            <span>14 episodios</span>
+                        </div>
+                        <div class="season-year">2001-2002</div>
+                    </div>
+                    <a href="./Temporada 3 El Mundo Virtual de Noah/index.html" class="access-btn" onclick="showLoading(event, 'El Mundo Virtual de Noah')">
+                        Acceder a Temporada
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Temporada 3.5 -->
+            <div class="season-card">
+                <div class="season-image">
+                    <div class="season-icon">⚡</div>
+                </div>
+                <div class="season-info">
+                    <div class="season-number">TEMPORADA 3.5</div>
+                    <div class="season-title">Final de Ciudad Batalla</div>
+                    <div class="season-description">
+                        La emocionante conclusión del torneo Battle City con el enfrentamiento final contra Marik.
+                    </div>
+                    <div class="season-stats">
+                        <div class="season-episodes">
+                            <span>📺</span>
+                            <span>50 episodios</span>
+                        </div>
+                        <div class="season-year">2002</div>
+                    </div>
+                    <a href="./Temporada 3.5 Final de Ciudad Batallas/index.html" class="access-btn" onclick="showLoading(event, 'Final de Ciudad Batalla')">
+                        Acceder a Temporada
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Temporada 4 -->
+            <div class="season-card">
+                <div class="season-image">
+                    <div class="season-icon">🐉</div>
+                </div>
+                <div class="season-info">
+                    <div class="season-number">TEMPORADA 4</div>
+                    <div class="season-title">El Despertar de Los Dragones</div>
+                    <div class="season-description">
+                        Yugi y sus amigos viajan a Domino City para enfrentarse a los Rare Hunters y descubrir secretos ancestrales.
+                    </div>
+                    <div class="season-stats">
+                        <div class="season-episodes">
+                            <span>📺</span>
+                            <span>39 episodios</span>
+                        </div>
+                        <div class="season-year">2002-2003</div>
+                    </div>
+                    <a href="./Temporada 4 El Despertar de Los Dragones/index.html" class="access-btn" onclick="showLoading(event, 'El Despertar de Los Dragones')">
+                        Acceder a Temporada
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Temporada 5.5 -->
+            <div class="season-card">
+                <div class="season-image">
+                    <div class="season-icon">🔮</div>
+                </div>
+                <div class="season-info">
+                    <div class="season-number">TEMPORADA 5.5</div>
+                    <div class="season-title">Las Memorias del Faraon</div>
+                    <div class="season-description">
+                        El emocionante final de la serie donde se revelan los últimos secretos del Faraón y su conexión con Yugi.
+                    </div>
+                    <div class="season-stats">
+                        <div class="season-episodes">
+                            <span>📺</span>
+                            <span>28 episodios</span>
+                        </div>
+                        <div class="season-year">2004</div>
+                    </div>
+                    <a href="./TEMPORADA 5.5 Las Memorias del Faraon/index.html" class="access-btn" onclick="showLoading(event, 'Las Memorias del Faraon')">
+                        Acceder a Temporada
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Especial -->
+            <div class="season-card">
+                <div class="season-image">
+                    <div class="season-icon">💎</div>
+                </div>
+                <div class="season-info">
+                    <div class="season-number">ESPECIAL</div>
+                    <div class="season-title">Monstruos Encapsulados</div>
+                    <div class="season-description">
+                        Una aventura especial donde los monstruos de cartas cobran vida en el mundo real con consecuencias inesperadas.
+                    </div>
+                    <div class="season-stats">
+                        <div class="season-episodes">
+                            <span>📺</span>
+                            <span>12 episodios</span>
+                        </div>
+                        <div class="season-year">2003</div>
+                    </div>
+                    <a href="./Especial Monstruos Encapsulados/index.html" class="access-btn" onclick="showLoading(event, 'Monstruos Encapsulados')">
+                        Acceder a Temporada
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Pantalla de carga -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-logo">Yu-Gi-Oh! Nexus</div>
+        <div class="loading-text" id="loadingText">Cargando contenido...</div>
+        <div class="loading-animation">
+            <div class="loading-circle"></div>
+            <div class="loading-circle-inner"></div>
+        </div>
+        <div class="progress-bar">
+            <div class="progress" id="progressBar"></div>
+        </div>
+        <div class="loading-message" id="loadingMessage">Inicializando sistema dimensional...</div>
+    </div>
+    
+    <footer>
+        <p>Sistema de Archivo Dimensional Yu-Gi-Oh! &copy; 2023 | Solo usuarios registrados</p>
+    </footer>
+
+    <script>
+        // Crear partículas flotantes
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                const size = Math.random() * 6 + 2;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                particle.style.animationDelay = `${Math.random() * 15}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+        
+        // Función de carga actualizada para enlaces
+        function showLoading(event, seasonName) {
+            // Prevenir el comportamiento normal del enlace
+            event.preventDefault();
+            
+            const loadingScreen = document.getElementById('loadingScreen');
+            const progressBar = document.getElementById('progressBar');
+            const loadingMessage = document.getElementById('loadingMessage');
+            const loadingText = document.getElementById('loadingText');
+            const targetHref = event.currentTarget.getAttribute('href');
+            
+            loadingText.textContent = `Cargando ${seasonName}...`;
+            loadingScreen.classList.add('active');
+            
+            // Simular progreso
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += Math.random() * 10;
+                if (progress > 100) progress = 100;
+                progressBar.style.width = `${progress}%`;
+                
+                // Cambiar mensajes según el progreso
+                if (progress < 25) {
+                    loadingMessage.textContent = "Verificando permisos de acceso...";
+                } else if (progress < 50) {
+                    loadingMessage.textContent = "Cargando datos de la temporada...";
+                } else if (progress < 75) {
+                    loadingMessage.textContent = "Preparando episodios...";
+                } else {
+                    loadingMessage.textContent = "¡Acceso concedido! Redirigiendo...";
+                }
+                
+                if (progress >= 100) {
+                    clearInterval(interval);
+                    // Redirigir al href original del enlace
+                    setTimeout(() => {
+                        window.location.href = targetHref;
+                    }, 500);
+                }
+            }, 200);
+        }
+        
+        // Cerrar sesión
+        function logout() {
+            if(confirm('¿Estás seguro de que quieres cerrar sesión?')) {
+                // Eliminar datos de usuario
+                localStorage.removeItem('yuGiOhUser');
+                // Redirigir al login
+                window.location.href = 'index.html';
+            }
+        }
+        
+        // Verificar si hay un usuario logueado
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentUser = localStorage.getItem('yuGiOhUser');
+            if (!currentUser) {
+                // Si no hay usuario, redirigir al login
+                window.location.href = 'index.html';
+            } else {
+                // Mostrar información del usuario
+                const userData = JSON.parse(currentUser);
+                document.getElementById('userName').textContent = userData.name || 'Duelista';
+                document.getElementById('userAvatar').textContent = (userData.name || 'U').charAt(0).toUpperCase();
+            }
+            
+            // Inicializar partículas
+            createParticles();
+        });
+    </script>
+</body>
+</html>
